@@ -31,3 +31,5 @@ main>section:not(.dark):nth-of-type(3n):before{content:"";position:absolute;inse
 @supports(animation-timeline:view()){main>section .tile,main>section .doc,main>section .warehouse{animation:soft-rise linear both;animation-timeline:view();animation-range:entry 0% entry 25%}}
 .foot .footer-logo{background:transparent;border-radius:0;mix-blend-mode:normal}.brand .original-logo{mix-blend-mode:multiply}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.mirror-copy{line-height:1.75}.mirror-copy p+p{margin-top:14px}.mirror-stats{margin:0;width:100%}.mirror-form{background:var(--deep);padding:16px;border-radius:20px}.mirror-contacts .email-list{font-size:13px;overflow-wrap:anywhere}.mirror-contacts .contact{gap:12px}.mirror-map{width:100%;height:330px;border:0;border-radius:20px;background:var(--pale)}.mirror-bottom{margin-top:0;border:0;padding:0;align-items:center}.mirror-bottom .footer-logo{width:205px;height:auto;background:none}.sub h1{font-size:clamp(30px,4vw,55px)}.contact h2{font-size:28px}.mirror-form .fields{gap:14px}.form-required{font-size:12px;margin-bottom:15px}
